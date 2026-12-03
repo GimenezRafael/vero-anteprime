@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Assistente WhatsApp per parrucchieri e barbieri · Esempio VERO</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ea;--ink:#231f20;--muted:#6f6668;--acc:#c08a3e;--acc-d:#8d6327}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.vero-bar{background:#231f20;color:#d9d2d3;font-size:12.5px;text-align:center;padding:9px 14px}.vero-bar b{color:#fff}
+.top{max-width:1100px;margin:auto;padding:56px 20px 20px;display:grid;grid-template-columns:1fr 380px;gap:50px;align-items:start}
+.eyebrow{color:var(--acc-d);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:12px 0 16px;font-weight:800}
+.lead{color:var(--muted);font-size:17px;margin-bottom:26px}
+.feat{display:grid;gap:12px;margin-bottom:26px}.feat div{background:#fff;border-radius:14px;padding:16px 18px;border:1px solid #0000000d}
+.feat b{display:block}.feat span{color:var(--muted);font-size:14.5px}
+.note{font-size:13px;color:var(--muted)}
+.phone{background:#111;border-radius:36px;padding:12px;box-shadow:0 30px 60px -25px #0007;position:sticky;top:20px}
+.screen{background:#efeae2;border-radius:26px;overflow:hidden;height:640px;display:flex;flex-direction:column}
+.wh{background:#075e54;color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center}
+.av{width:36px;height:36px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-weight:700}
+.wh small{display:block;opacity:.8;font-size:11.5px}
+.chat{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:82%;padding:8px 11px;border-radius:10px;font-size:13.8px;box-shadow:0 1px 0 #0000001a;opacity:0;transform:translateY(6px);transition:.35s;white-space:pre-line}
+.m.show{opacity:1;transform:none}
+.in{background:#fff;align-self:flex-start}.out{background:#d9fdd3;align-self:flex-end}
+.m i{display:block;text-align:right;font-style:normal;font-size:10.5px;color:#667781;margin-top:2px}
+.sep{align-self:center;background:#e1f2fb;color:#54656f;font-size:11.5px;padding:4px 10px;border-radius:7px;opacity:0;transition:.35s}.sep.show{opacity:1}
+.replay{display:block;margin:12px auto 0;background:none;border:1px solid #fff5;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;cursor:pointer}
+.price{max-width:1100px;margin:auto;padding:20px 20px 70px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.how div{background:#fff;border-radius:14px;padding:20px;border:1px solid #0000000d}
+.how b{color:var(--acc-d);font-size:30px;display:block}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 20px 40px}
+@media(max-width:860px){.top{grid-template-columns:1fr}.phone{position:static;max-width:380px;margin:auto}.how{grid-template-columns:1fr}}
+</style></head><body>
+<div class="vero-bar"><b>Esempio dimostrativo</b> di VERO · attività di fantasia · il vostro sito/assistente viene preparato con i vostri dati, foto e servizi</div>
+<div class="top"><div><div class="eyebrow">Assistente WhatsApp per parrucchieri e barbieri</div><h1>Prenota i clienti anche mentre avete le mani occupate.</h1><p class="lead">Mentre tagliate e fate colore, i messaggi restano senza risposta. L'assistente risponde su WhatsApp, propone gli orari liberi e fissa l'appuntamento.</p>
+<div class="feat"><div><b>Prenotazioni 24 ore su 24</b><span>Anche la sera e la domenica, senza app e senza commissioni.</span></div><div><b>Promemoria automatici</b><span>Il giorno prima ricorda l'appuntamento: meno buchi in agenda.</span></div><div><b>Richiamo dei clienti</b><span>Chi non torna da qualche settimana riceve un messaggio gentile.</span></div></div>
+<p class="note">A destra: una conversazione di prova con «Salone Aurora», un'attività di fantasia. Il vostro assistente usa i vostri servizi, orari e prezzi.</p></div>
+<div class="phone"><div class="screen"><div class="wh"><div class="av">S</div><div>Salone Aurora<small>assistente · online</small></div></div><div class="chat" id="chat"><div class="m in">Ciao! Domani avete posto per taglio e piega?<i>21:47</i></div><div class="m out">Ciao Giulia! Domani ho libero alle 10:30, alle 15:00 o alle 17:30. Quale preferisci?<i>21:47</i></div><div class="m in">17:30 perfetto<i>21:48</i></div><div class="m out">Fatto ✅ Taglio + piega domani alle 17:30 con Sara. Ti mando un promemoria la mattina.<i>21:48</i></div><div class="sep">Il giorno dopo</div><div class="m out">Buongiorno Giulia! Ti ricordo taglio + piega oggi alle 17:30. Per spostarlo basta rispondere qui.<i>09:00</i></div><div class="sep">5 settimane dopo</div><div class="m out">Ciao Giulia, è passato un po&#x27; dall&#x27;ultimo taglio 😊 Questa settimana ho posto giovedì alle 18:00: te lo tengo?<i>10:15</i></div><div class="m in">Sì dai, giovedì va bene!<i>10:32</i></div></div></div>
+<button class="replay" onclick="play()">↻ Rivedi la conversazione</button></div></div>
+<div class="price"><h2 style="font-size:28px;margin-bottom:14px">Come si attiva</h2><div class="how">
+<div><b>1</b>Ci mandate servizi, orari e prezzi (anche una foto del listino va bene).</div>
+<div><b>2</b>Configuriamo l'assistente sul vostro numero WhatsApp Business in pochi giorni.</div>
+<div><b>3</b>Voi lavorate: risponde, prenota, ricorda gli appuntamenti e richiama chi non torna da un po'.</div></div></div>
+<footer>Esempio dimostrativo realizzato da VERO · Lainate (MI) · attività e conversazione di fantasia</footer>
+<script>
+function play(){const els=[...document.querySelectorAll('#chat .m,#chat .sep')];els.forEach(e=>e.classList.remove('show'));
+els.forEach((e,i)=>setTimeout(()=>{e.classList.add('show');const c=document.getElementById('chat');c.scrollTop=c.scrollHeight;},600+i*1100));}
+play();
+</script></body></html>
